@@ -1,20 +1,12 @@
-### Hi, I'm Shazzad (Mukit)
+### Hi, I'm Mukit
 
 I build **AI product systems** that turn messy evidence into decisions — mostly in edtech and emerging-market **market intelligence**.
 
 **Lately I've been working on**
 
-- **[Moncho](https://www.moncho.ai/)** — AI-native market intelligence: sector structure, operators, pricing signals, and value-chain reasoning with human-in-the-loop publish gates
+- **[Moncho](https://www.moncho.ai/)** — Moncho.ai is building a market sizing and value chain analysis platform to quantify and map economic opportunities
 - **Agentic product systems** — multi-agent research / extraction / validation workflows, RAG, evaluation, and observability (not demos-only)
-- **Edtech AI** — assessment content automation ([Edmate](https://github.com/shmukit/Edmate)), adaptive learning roadmaps ([10MS AI-GG](https://github.com/shmukit/10MS_AI-GG)), and GenAI learning features shipped at 10 Minute School
-
-**Selected public work**
-
-| Project | What it is |
-| --- | --- |
-| [Edmate](https://github.com/shmukit/Edmate) | Modular assessment-content automation engine grounded in learning science |
-| [10MS_AI-GG](https://github.com/shmukit/10MS_AI-GG) | Expert-led learning roadmaps with spaced-repetition pathways |
-| [Portfolio](https://github.com/shmukit/Portfolio) | Source for [mukit.xyz](https://www.mukit.xyz/) — case studies & timeline |
+- **Edtech AI** — assessment content automation ([Edmate](https://github.com/shmukit/Edmate))
 
 **Background in one breath:** Lead Product Manager at [10 Minute School](https://10minuteschool.com/) (Sequoia-backed; Bangladesh's largest edtech) → founder / builder at Moncho → edtech consultant & Co-PI on IDRC edtech research in South / Southeast Asia.
 
